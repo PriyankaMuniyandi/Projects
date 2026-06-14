@@ -1,0 +1,74 @@
+<html>
+    <head>
+        <title>Javascript</title>
+        <style>
+            body{
+                background-color:cadetblue;
+                width: 400px;
+            }
+            input{
+                border-radius:20px;
+            }
+            .content{
+                background-color:dimgrey;
+                width:300px;
+                margin:100px;
+                padding:20px;
+                border-radius:10px;
+                color:antiquewhite;
+                justify-content:right;
+
+            }
+            input[type="submit"]{
+                background-color: red;
+                color:white;
+                width: 70px;
+                height: 35px;
+            }
+            .content:hover{
+                background-color:darkslategrey;
+
+            }
+        </style>
+    </head>
+    <body>
+        <script>
+            function storedata(){
+                let name=document.contactform.name.value;
+                let email=document.contactform.email.value;
+                let password=document.contactform.password.value;
+                let cpassword=document.contactform.cpassword.value;
+                let city=document.contactform.city.value;
+                let code=document.contactform.code.value;
+                let result= "Entered details:\n"+"Name : "+name+"\n"+
+                            "Email "+email+"\n"+
+                            "Password : " +password+"\n"+
+                            "Confirm Password: "+cpassword+"\n"+
+                            "City  :"+city+"\n"+
+                            "Postal Code :"+code;
+                alert(result);
+                
+
+            }
+        </script>
+            <div class="content">
+                <center><h2>Registration</h2></center>
+        <form name="contactform" onsubmit="return storedata()">
+            <label>Name*  </label><br>
+            <input type="text" name="name"><br>
+            <label>Email*</label><br>
+            <input type="text" name="email" required><br>
+            <label>Password</label><br>
+            <input type="password" name="password"><br>
+            <label>Confirm Password*</label><br>
+            <input type="password" name="cpassword"><br>
+            <label>city</label><br>
+            <input type="text" name="city"><br>
+            <label>Postal code</label><br>
+            <input type="text" name="code"><br>
+            <center><input type="submit" value="submit"></center>
+        </form>
+        </div>
+    
+    </body>
+</html>
